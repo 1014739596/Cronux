@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Cronux</title>
+    <link rel="icon" type="image/png" href="Logo.png">
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="card" role="region" aria-labelledby="title">
+        <h1 id="title" class="brand">Cronómetro</h1>
+
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <span class="time" id="minutes">00</span>
+          <span class="colon">:</span>
+          <span class="time" id="seconds">00</span>
+          <span class="colon">.</span>
+          <span class="centis" id="centis">00</span>
+        </div>
+
+        <div class="controls">
+          <button id="startBtn" class="btn primary">Iniciar</button>
+          <button id="stopBtn" class="btn">Pausar</button>
+          <button id="lapBtn" class="btn">Vuelta</button>
+          <button id="resetBtn" class="btn ghost">Reiniciar</button>
+        </div>
+
+        <ol id="laps" class="laps" aria-live="polite"></ol>
+
+        <p class="hint">Atajos: <strong>Space</strong> Iniciar/Pausar — <strong>R</strong> Reiniciar</p>
+      </section>
+
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
